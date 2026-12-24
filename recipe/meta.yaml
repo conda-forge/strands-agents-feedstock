@@ -1,5 +1,5 @@
 {% set name = "strands-agents" %}
-{% set version = "1.70.0" %}
+{% set version = "1.71.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/strands_agents-{{ version }}.tar.gz
-  sha256: afa50b443a4d39f012c068b061fb47fa5c7a4f48bd63450c4fc11c4090c487cb
+  sha256: 3790db0a3e2d4eba9ca30210b45463df2945b81e3c8e04ab2ee6dbd36b8637da
 
 build:
   noarch: python
@@ -31,7 +31,7 @@ requirements:
     - pydantic >=2.4.0,<3.0.0
     - pyyaml >=6.0.0,<7.0.0
     - typing_extensions >=4.13.2,<5.0.0
-    - watchdog >=6.0.0,<7.0.0
+    - watchdog >=6.0.0,<8.0.0
     - opentelemetry-api >=1.30.0,<2.0.0
     - opentelemetry-sdk >=1.30.0,<2.0.0
     - opentelemetry-instrumentation-threading >=0.51b0,<1.00b0
