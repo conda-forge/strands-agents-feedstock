@@ -1,5 +1,5 @@
 {% set name = "strands-agents" %}
-{% set version = "1.71.0" %}
+{% set version = "1.72.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/strands_agents-{{ version }}.tar.gz
-  sha256: 3790db0a3e2d4eba9ca30210b45463df2945b81e3c8e04ab2ee6dbd36b8637da
+  sha256: c374507f1327c2813c23ea7bdf7c0655598969a9e0ed7774b050419cf805a439
 
 build:
   noarch: python
